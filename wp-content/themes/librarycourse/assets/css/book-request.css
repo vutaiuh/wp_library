@@ -1,0 +1,614 @@
+.bookreq-page {
+  /* Extra radii / spacing not present in the base token set */
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-xxl: 48px;
+  --space-section: 96px;
+
+  background: var(--canvas);
+  color: var(--body);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.bookreq-page * {
+  box-sizing: border-box;
+}
+
+.bookreq-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* --------------------------------------------------------------------
+   Hero
+   -------------------------------------------------------------------- */
+
+.bookreq-hero {
+  text-align: center;
+  padding: var(--space-section) 0 var(--space-xl);
+}
+
+.bookreq-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  margin-bottom: var(--space-md);
+}
+
+.bookreq-hero h1 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 1.1;
+  letter-spacing: -1px;
+  color: var(--ink);
+  margin: 0 0 var(--space-md);
+}
+
+.bookreq-hero p {
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--body);
+  max-width: 560px;
+  margin: 0 auto var(--space-lg);
+}
+
+.bookreq-hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+/* --------------------------------------------------------------------
+   Buttons
+   -------------------------------------------------------------------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 20px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  text-decoration: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.btn-primary:hover,
+.btn-primary:active,
+.btn-primary:focus-visible {
+  background: var(--primary-active);
+}
+
+.btn-secondary {
+  background: var(--canvas);
+  color: var(--ink);
+  border-color: var(--hairline);
+}
+
+.btn-secondary:hover {
+  border-color: var(--muted-soft);
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* --------------------------------------------------------------------
+   Notices
+   -------------------------------------------------------------------- */
+
+.bookreq-notice {
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0 0 var(--space-lg);
+  border: 1px solid transparent;
+}
+
+.bookreq-notice.success {
+  background: rgba(93, 184, 114, 0.12);
+  border-color: rgba(93, 184, 114, 0.3);
+  color: #3c7a4d;
+}
+
+.bookreq-notice.error {
+  background: rgba(198, 69, 69, 0.12);
+  border-color: rgba(198, 69, 69, 0.3);
+  color: var(--error);
+}
+
+/* --------------------------------------------------------------------
+   Request form card
+   -------------------------------------------------------------------- */
+
+.bookreq-form-section {
+  padding: var(--space-xl) 0 var(--space-section);
+}
+
+.bookreq-card {
+  background: var(--surface-card);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.bookreq-card h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 28px;
+  letter-spacing: -0.3px;
+  color: var(--ink);
+  margin: 0 0 var(--space-xs);
+}
+
+.bookreq-card-sub {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0 0 var(--space-lg);
+}
+
+.bookreq-field {
+  margin-bottom: var(--space-md);
+}
+
+.bookreq-field label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--body-strong);
+  margin-bottom: 6px;
+}
+
+.bookreq-field .req {
+  color: var(--primary);
+}
+
+.bookreq-input,
+.bookreq-textarea {
+  display: block;
+  width: 100%;
+  background: var(--canvas);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+  font-size: 16px;
+  font-family: var(--font-sans);
+  color: var(--ink);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.bookreq-input {
+  height: 40px;
+}
+
+.bookreq-textarea {
+  min-height: 110px;
+  line-height: 1.55;
+  resize: vertical;
+}
+
+.bookreq-input:focus,
+.bookreq-textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(204, 120, 92, 0.15);
+}
+
+.bookreq-field-hint {
+  font-size: 13px;
+  color: var(--muted-soft);
+  margin-top: 6px;
+}
+
+.bookreq-form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  margin-top: var(--space-lg);
+}
+
+.bookreq-form-footer p {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* Logged-out state */
+
+.bookreq-login-required {
+  text-align: center;
+  padding: var(--space-xl);
+  background: var(--surface-card);
+  border-radius: var(--radius-lg);
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.bookreq-login-required h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 28px;
+  letter-spacing: -0.3px;
+  color: var(--ink);
+  margin: 0 0 var(--space-xs);
+}
+
+.bookreq-login-required p {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0 0 var(--space-lg);
+}
+
+.bookreq-login-required .btn {
+  margin: 0 6px;
+}
+
+/* --------------------------------------------------------------------
+   List section: header, tabs, sort
+   -------------------------------------------------------------------- */
+
+.bookreq-list-section {
+  padding: 0 0 var(--space-section);
+}
+
+.bookreq-list-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+}
+
+.bookreq-list-header h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 28px;
+  letter-spacing: -0.3px;
+  color: var(--ink);
+  margin: 0;
+}
+
+.bookreq-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+.bookreq-tabs {
+  display: flex;
+  gap: 4px;
+  background: var(--surface-soft);
+  padding: 4px;
+  border-radius: var(--radius-pill);
+  overflow-x: auto;
+}
+
+.bookreq-tabs a {
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.bookreq-tabs a.active {
+  background: var(--canvas);
+  color: var(--ink);
+}
+
+.bookreq-sort {
+  height: 40px;
+  padding: 0 36px 0 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--hairline);
+  background: var(--canvas)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%236c6a64' stroke-width='1.6'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E")
+    no-repeat right 12px center;
+  background-size: 14px;
+  appearance: none;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.bookreq-sort:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+/* --------------------------------------------------------------------
+   Request grid + cards
+   -------------------------------------------------------------------- */
+
+.bookreq-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+}
+
+.bookreq-item {
+  display: flex;
+  flex-direction: column;
+  background: var(--canvas);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+}
+
+.bookreq-item-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  margin-bottom: 4px;
+}
+
+.bookreq-item h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.3;
+  letter-spacing: -0.2px;
+  color: var(--ink);
+  margin: 0;
+}
+
+.bookreq-author {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0 0 var(--space-sm);
+}
+
+.bookreq-reason {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--body);
+  margin: 0 0 var(--space-lg);
+  flex-grow: 1;
+}
+
+.bookreq-item-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--hairline);
+}
+
+.bookreq-requester {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--muted);
+  min-width: 0;
+}
+
+.bookreq-requester img {
+  width: 24px;
+  height: 24px;
+  border-radius: var(--radius-pill);
+  flex-shrink: 0;
+}
+
+.bookreq-requester span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Status badges */
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+}
+
+.badge-pending {
+  background: rgba(212, 160, 23, 0.14);
+  color: #9c7a14;
+}
+
+.badge-approved {
+  background: rgba(93, 184, 114, 0.14);
+  color: #3c7a4d;
+}
+
+.badge-rejected {
+  background: rgba(198, 69, 69, 0.14);
+  color: var(--error);
+}
+
+/* Like / vote button */
+
+.bookreq-like {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--canvas);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-pill);
+  padding: 6px 14px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--body);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.bookreq-like svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.bookreq-like:hover:not(:disabled) {
+  border-color: var(--primary);
+  color: var(--primary-active);
+}
+
+.bookreq-like.liked {
+  background: var(--surface-cream-strong);
+  border-color: var(--primary);
+  color: var(--primary-active);
+}
+
+.bookreq-like.liked svg {
+  fill: var(--primary);
+  stroke: var(--primary);
+}
+
+.bookreq-like:disabled {
+  cursor: default;
+}
+
+/* Empty state */
+
+.bookreq-empty {
+  text-align: center;
+  padding: var(--space-xxl) var(--space-lg);
+  color: var(--muted);
+  background: var(--surface-soft);
+  border-radius: var(--radius-lg);
+}
+
+.bookreq-empty p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Pagination */
+
+.bookreq-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: var(--space-xl);
+  flex-wrap: wrap;
+}
+
+.bookreq-pagination a,
+.bookreq-pagination span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  height: 36px;
+  padding: 0 10px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--hairline);
+  color: var(--body);
+  text-decoration: none;
+  font-size: 14px;
+  background: var(--canvas);
+}
+
+.bookreq-pagination .current {
+  background: var(--primary);
+  color: var(--on-primary);
+  border-color: var(--primary);
+}
+
+.bookreq-pagination a:hover {
+  border-color: var(--muted-soft);
+}
+
+/* --------------------------------------------------------------------
+   Responsive
+   -------------------------------------------------------------------- */
+
+@media (max-width: 1024px) {
+  .bookreq-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .bookreq-hero {
+    padding: var(--space-xxl) 0 var(--space-lg);
+  }
+
+  .bookreq-hero h1 {
+    font-size: 32px;
+  }
+
+  .bookreq-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bookreq-list-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .bookreq-controls {
+    justify-content: space-between;
+  }
+
+  .bookreq-card,
+  .bookreq-login-required {
+    padding: var(--space-lg);
+  }
+
+  .bookreq-form-footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-sm);
+  }
+
+  .bookreq-form-footer .btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,77 @@
+# ── OS ──────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── IDE / Editor ───────────────────────────────────
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# ── Environment & secrets ──────────────────────────
+.env
+.env.*
+!.env.example
+wp-config.php
+wp-config-local.php
+
+# ── Logs & debug ───────────────────────────────────
+*.log
+wp-content/debug.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── WordPress runtime (generated) ──────────────────
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/backups/
+wp-content/backup-db/
+wp-content/advanced-cache.php
+wp-content/object-cache.php
+wp-content/wp-cache-config.php
+
+# ── Third-party plugins (giữ plugin custom) ──────
+wp-content/plugins/*
+!wp-content/plugins/library-cron/
+!wp-content/plugins/index.php
+
+# ── Third-party themes (giữ theme custom) ────────
+wp-content/themes/*
+!wp-content/themes/librarycourse/
+!wp-content/themes/index.php
+
+# ── Dependencies / build ───────────────────────────
+node_modules/
+vendor/
+composer.phar
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ── Database dumps ─────────────────────────────────
+*.sql
+*.sql.gz
+
+# ── Archives & temp ────────────────────────────────
+*.zip
+*.tar
+*.tar.gz
+*.rar
+tmp/
+temp/
+
+# ── PHPUnit / test artifacts ───────────────────────
+.phpunit.result.cache
+coverage/
+.php_cs.cache
+
+# ── Docker local overrides ─────────────────────────
+docker-compose.override.yml
